@@ -1,8 +1,8 @@
-from Transformer.Metrics import metric
-import Transformer.Model
-from Transformer.DataFrame import DataFrameDataset
+from transformer.Metrics import metric
+import transformer.Model
+from transformer.DataFrame import DataFrameDataset
 from torch.utils.data import DataLoader
-from Transformer.Tools import EarlyStopping, adjustLearningRate
+from transformer.Tools import EarlyStopping, adjustLearningRate
 
 import pandas as pd
 import numpy as np
@@ -34,7 +34,7 @@ class Model_Interface():
         self.model = self.buildModel().to(self.device)
 
     def buildModel(self):
-        model = Transformer.Model.Model(self.args).float()
+        model = transformer.Model.Model(self.args).float()
         return model
 
     def getData(self, flag, data):

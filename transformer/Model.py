@@ -1,8 +1,8 @@
 import torch
 import torch.nn as nn
-from Transformer.EncodingnDecoding import Decoder, DecoderLayer, Encoder, EncoderLayer
-from Transformer.Attention import FullAttention, AttentionLayer
-from Transformer.Embedding import DataEmbedding
+from transformer.EncodingnDecoding import Decoder, DecoderLayer, Encoder, EncoderLayer
+from transformer.Attention import FullAttention, AttentionLayer
+from transformer.Embedding import DataEmbedding
 
 class Model(nn.Module):
     

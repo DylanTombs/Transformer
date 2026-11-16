@@ -44,7 +44,8 @@ class Encoder(nn.Module):
         else:
             for attnLayer in self.attnLayers:
                 x, attn = attnLayer(x, attnMask=attnMask)
-                attns.append(attn)
+                if attn is not None:
+                    attns.append(attn)
 
         if self.norm is not None:
             x = self.norm(x)
