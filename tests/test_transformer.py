@@ -1,11 +1,11 @@
-"""Unit tests for the Transformer model (research/transformer/Model.py).
+"""Unit tests for the Transformer model (transformer/Model.py).
 """
 import inspect
 import pytest
 import torch
 from argparse import Namespace
 
-# conftest.py adds research/ to sys.path
+# pytest.ini puts the repo root on sys.path
 import transformer.Model as ModelModule
 
 

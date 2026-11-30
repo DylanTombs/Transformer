@@ -2,7 +2,7 @@
 Interface.py — canonical training + inference entry point.
 
 Training (CLI):
-    python research/transformer/Interface.py --data-path all_stocks_processed.csv
+    python -m transformer.Interface --data-path all_stocks_processed.csv
 
 Inference (import):
     from transformer.Interface import Model_Interface
