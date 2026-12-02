@@ -1,6 +1,5 @@
 # Transformer
 
-[![tests](https://github.com/DylanTombs/Transformer/actions/workflows/tests.yml/badge.svg)](https://github.com/DylanTombs/Transformer/actions/workflows/tests.yml)
 ![Python](https://img.shields.io/badge/python-3.10%2B-3776AB?logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-from%20scratch-EE4C2C?logo=pytorch&logoColor=white)
 ![Last commit](https://img.shields.io/github/last-commit/DylanTombs/Transformer)
