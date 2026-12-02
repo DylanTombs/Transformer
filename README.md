@@ -1,5 +1,11 @@
 # Transformer
 
+[![tests](https://github.com/DylanTombs/Transformer/actions/workflows/tests.yml/badge.svg)](https://github.com/DylanTombs/Transformer/actions/workflows/tests.yml)
+![Python](https://img.shields.io/badge/python-3.10%2B-3776AB?logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-from%20scratch-EE4C2C?logo=pytorch&logoColor=white)
+![Last commit](https://img.shields.io/github/last-commit/DylanTombs/Transformer)
+![Code size](https://img.shields.io/github/languages/code-size/DylanTombs/Transformer)
+
 A from-scratch encoder–decoder Transformer in PyTorch that forecasts a stock's next-day close from the previous 30 days of price and technical-indicator data. Every component (embeddings, attention, masking, encoder and decoder layers) is written by hand, so the repo doubles as a guide to how a Transformer works on time series.
 
 ![Architecture: a 30-day window goes through embedding, a 3-layer encoder and a 2-layer decoder, and comes out as one predicted close](docs/architecture.png)
