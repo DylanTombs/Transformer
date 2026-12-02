@@ -7,3 +7,4 @@ __pycache__/
 *.csv
 checkpoints/
 .DS_Store
+docs/manim/out/
